@@ -21,10 +21,10 @@ jobs:
     steps:
       - uses: actions/checkout@v7
 
-      - uses: cachix/install-nix-action@v31
+      - uses: cachix/install-nix-action@v32
 
       # Pull from devenv's and this repo's caches; push when the token is set.
-      - uses: cachix/cachix-action@v17
+      - uses: cachix/cachix-action@v18
         with:
           name: the-dr-lazy
           extraPullNames: devenv
